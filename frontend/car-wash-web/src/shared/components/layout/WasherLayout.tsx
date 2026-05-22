@@ -4,10 +4,15 @@ import { BottomNav } from '@/shared/components/layout/BottomNav';
 import { ROUTES } from '@/router/routes';
 
 const WASHER_NAV = [
-  { label: 'Jobs',    path: ROUTES.WASHER.HOME,    icon: Briefcase },
+  {
+    label: 'Jobs',
+    path: ROUTES.WASHER.HOME,
+    icon: Briefcase,
+    activePatterns: [ROUTES.WASHER.HOME, '/washer/jobs/:id'],
+  },
   { label: 'History', path: ROUTES.WASHER.HISTORY, icon: Clock },
-  { label: 'Alerts',  path: ROUTES.WASHER.ALERTS,  icon: Bell },
-  { label: 'Profile', path: ROUTES.WASHER.PROFILE,  icon: User },
+  { label: 'Alerts',  path: ROUTES.WASHER.ALERTS, icon: Bell },
+  { label: 'Profile', path: ROUTES.WASHER.PROFILE, icon: User },
 ];
 
 interface WasherLayoutProps {
